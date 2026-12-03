@@ -1,0 +1,120 @@
+MAGGIE MAGGIE FASHION & BEAUTY STORE
+NETLIFY DRAG-AND-DROP DEPLOYMENT REPORT
+Audit date: 3 December 2026
+
+DEPLOYMENT FOLDER
+C:\Fashion & Beauty Store\netlify-deploy
+
+STATUS: READY FOR NETLIFY DRAG-AND-DROP DEPLOYMENT
+
+This is a plain static HTML, CSS and JavaScript site. No build command, package installation, environment variables, database or server-side runtime is required.
+
+1. FILES INCLUDED
+
+Website files: 137 (approximately 11.4 MB)
+Files including this report: 138
+
+Root files:
+- index.html
+- style.css
+- script.js
+- robots.txt
+- DEPLOYMENT-REPORT.txt (this report)
+
+Images:
+- images/logo.png (official logo)
+- images/placeholder.svg (local fallback image)
+- images/products/ - 108 image files
+  - 104 product photographs, one unique image for every catalogue product
+  - 4 supporting hero/about/new-collection photographs
+- images/gallery/ - 23 shop photographs
+
+Image file total: 133 (131 JPG, 1 PNG, 1 SVG)
+The 104 catalogue products use 104 unique product image files. The 23 gallery photographs are all included.
+
+Excluded from the deployment folder:
+- .git
+- JUBA STAR OFFICE
+- juba-star-private
+- README.md and images/README.md (documentation only)
+- .gitignore
+- temporary files, credentials, personal documents and unrelated projects
+
+No hidden files, private keys, API keys, passwords or local absolute paths were found in the deployed HTML, CSS, JS or robots.txt.
+
+2. BUSINESS INFORMATION VERIFIED
+
+- Business name: Maggie Maggie Fashion & Beauty Store
+- Telephone: 0922323191
+- Telephone link: tel:0922323191
+- WhatsApp: +211922323191
+- WhatsApp link: https://wa.me/211922323191
+- Address: Gumbo, Juba, South Sudan
+- Currency: South Sudanese Pounds (SSP)
+- Opening hours: Monday to Saturday, 9:00am to 6:00pm
+
+The page contains 3 telephone links and 4 WhatsApp links. Every telephone link uses tel:0922323191. Every WhatsApp link uses https://wa.me/211922323191. The WhatsApp URL returned HTTP 200 and redirected to WhatsApp with phone number 211922323191.
+
+3. TESTS RUN ON THE COPIED DEPLOYMENT FOLDER
+
+The copied folder, not the original project folder, was served locally at http://localhost:8124 and tested in Chromium.
+
+PASS - Homepage loads with HTTP 200 and the correct page title.
+PASS - style.css and script.js load with HTTP 200 and correct content types.
+PASS - 104 catalogue products render with 104 unique product images.
+PASS - 116 product cards are present because 12 products also appear in the New 2026 section.
+PASS - Every product card's name, image, price and add-to-cart ID matches the catalogue data.
+PASS - All 49 shop category filter buttons return the expected product count and correct active state.
+PASS - Search tested with: ankara, gold, skincare, makeup, dress, bag, zzzzzz, Aso Rock, an HTML/script payload, and "SSP 26,500".
+PASS - Search results and empty states are correct; pasted HTML is displayed as text and not executed.
+PASS - Cart add, quantity increase, quantity decrease, remove and empty-cart state work.
+PASS - Cart subtotal, saved cart state, free-delivery threshold and delivery fee calculations work.
+PASS - Juba delivery is SSP 2,500 below SSP 25,000; pickup and totals are correct.
+PASS - Product details modal opens with the correct product, quantity controls and WhatsApp enquiry link.
+PASS - Gallery shows 8 preview photos, expands to all 23 photos, and lightbox previous/next/wrap-around/Escape work.
+PASS - Desktop navigation: all 10 navigation links scroll to valid sections.
+PASS - Mobile menu opens and closes correctly and closes after a navigation link is selected.
+PASS - All internal section links resolve; 0 broken hash links.
+PASS - All 133 image files returned HTTP 200 and loaded as valid image types (11.24 MB total).
+PASS - 0 broken images, 0 images missing alt text and 0 duplicate product image hashes.
+PASS - All 134 unique local file references resolve, plus the fallback image; 136 local HTTP requests including the root page returned HTTP 200.
+PASS - 0 case-sensitive path mismatches, so the paths are safe on Netlify's Linux servers.
+PASS - Responsive layout tested at 320, 375, 768 and 1440 pixels with no page-level horizontal overflow.
+PASS - Mobile product modal and cart drawer fit inside the viewport.
+PASS - Mobile search expands without causing horizontal overflow.
+PASS - Normal page load: 0 JavaScript console errors, 0 console warnings, 0 failed requests and 0 HTTP error responses.
+PASS - Lighthouse on the deployed copy: 100 Accessibility, 100 Best Practices, 100 SEO.
+PASS - External WhatsApp, Google Fonts and OpenStreetMap URLs returned HTTP 200.
+PASS - File integrity: all 137 required website files in the deployment folder match the source files by SHA-256 hash.
+PASS - Missing-file test correctly returned HTTP 404; site root returned HTTP 200.
+PASS - robots.txt is present at the deployment root.
+
+TESTS FAILED: 0
+
+4. REMAINING LIMITATIONS
+
+1. No backend or payment gateway exists. Checkout, contact and newsletter forms are demos. The checkout page clearly states: "no payment is taken, no order is placed and nothing is stored in a database." Real orders must be placed by telephone or WhatsApp.
+
+2. Product names, descriptions, stock status and prices are sample catalogue data. The business must confirm final stock and SSP prices before launch.
+
+3. Image verification covered file presence, HTTP loading, image format, dimensions and uniqueness. It did not include a human visual review of every photograph for stock matching, watermarks or content suitability.
+
+4. The Facebook and Instagram footer links currently point to the generic Facebook and Instagram home pages, not confirmed shop profiles. Replace them with official profiles or remove them.
+
+5. A canonical URL, absolute Open Graph image URL and XML sitemap require the final Netlify domain and were not added.
+
+6. Testing was performed in Chromium on desktop viewports and emulated widths. A final check on a real Android phone and iPhone is still recommended, including a live telephone call and WhatsApp conversation.
+
+7. Google Fonts and the OpenStreetMap embed require an internet connection. All product and gallery images are local.
+
+5. NETLIFY INSTRUCTIONS
+
+Drag this exact folder into the Netlify Drop area:
+
+C:\Fashion & Beauty Store\netlify-deploy
+
+Do not drag the parent project folder. Do not add a build command. index.html is directly at the deployment root and is the site entry page.
+
+After Netlify assigns the live domain, test one telephone link and one WhatsApp link on a real phone, then add the final-domain canonical URL, absolute og:image URL and sitemap as described in the project README.
+
+No GitHub push and no automatic deployment was performed during this audit.
